@@ -1,0 +1,42 @@
+{
+  "name": "nyc-transit-rag-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Operational intelligence RAG copilot for NYC Subway dispatchers with hybrid search (pgvector + tsvector), reranking, strict inline citations, and MapLibre GL map grounding.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "db:init": "tsx scripts/init-db.ts",
+    "ingest": "tsx scripts/ingest.ts",
+    "eval": "tsx scripts/eval.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "adm-zip": "^0.5.16",
+    "csv-parse": "^5.6.0",
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^0.475.0",
+    "maplibre-gl": "^5.1.0",
+    "next": "^15.2.0",
+    "openai": "^4.85.0",
+    "pg": "^8.13.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/adm-zip": "^0.5.7",
+    "@types/node": "^22.13.0",
+    "@types/pg": "^8.11.11",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "dotenv": "^16.4.7",
+    "tailwindcss": "^4.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

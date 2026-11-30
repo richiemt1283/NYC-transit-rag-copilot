@@ -1,0 +1,290 @@
+[
+  {
+    "id": "EVAL-01",
+    "query": "How do we reroute southbound 4 and 5 express trains during a signal failure south of Grand Central-42 St (631S)?",
+    "expectedCitations": [
+      "MTA-SOP-SIGNAL-04, §3.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "Track 2",
+      "Track 1",
+      "10 MPH"
+    ]
+  },
+  {
+    "id": "EVAL-02",
+    "query": "What is the maximum speed when passing a Stop wayside signal under a Key-By Order on the Lexington Ave Line?",
+    "expectedCitations": [
+      "MTA-SOP-SIGNAL-04, §3.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "10 MPH",
+      "Rule 92(c)"
+    ]
+  },
+  {
+    "id": "EVAL-03",
+    "query": "Where are southbound 4 and 5 trains restored to Express Track 2 after bypassing a Lexington Ave signal fault?",
+    "expectedCitations": [
+      "MTA-SOP-SIGNAL-04, §3.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "14 St-Union Sq",
+      "Brooklyn Bridge-City Hall"
+    ]
+  },
+  {
+    "id": "EVAL-04",
+    "query": "How should dispatchers handle northbound Express Track 3 failures on the 4/5/6 during rush hour?",
+    "expectedCitations": [
+      "MTA-SOP-SIGNAL-04, §3.2"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "Brooklyn Bridge-City Hall",
+      "90-second"
+    ]
+  },
+  {
+    "id": "EVAL-05",
+    "query": "How fast must the Signal Maintainer Desk be notified if more than two consecutive track circuits fail on the Lexington Ave Line?",
+    "expectedCitations": [
+      "MTA-SOP-SIGNAL-04, §4.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "3 minutes"
+    ]
+  },
+  {
+    "id": "EVAL-06",
+    "query": "What interlocking crossovers are used to divert southbound 2 and 3 express trains onto Local Track 1 north of Times Sq-42 St?",
+    "expectedCitations": [
+      "MTA-SOP-EXPRESS-02, §2.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "96 St",
+      "72 St"
+    ]
+  },
+  {
+    "id": "EVAL-07",
+    "query": "How long should 1 local trains be held at 79 St or 66 St-Lincoln Center during a 2/3 southbound diversion?",
+    "expectedCitations": [
+      "MTA-SOP-EXPRESS-02, §2.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "90 seconds"
+    ]
+  },
+  {
+    "id": "EVAL-08",
+    "query": "What train separation is required if a CBTC WIU drop forces A/C/E trains into Fixed-Block Secondary Mode?",
+    "expectedCitations": [
+      "MTA-SOP-EXPRESS-02, §2.4"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "4.5 minutes"
+    ]
+  },
+  {
+    "id": "EVAL-09",
+    "query": "Which C trains should be short-turned to protect Queens Boulevard E headways during an 8th Ave CBTC degradation?",
+    "expectedCitations": [
+      "MTA-SOP-EXPRESS-02, §2.4"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "every third",
+      "Euclid Av",
+      "168 St"
+    ]
+  },
+  {
+    "id": "EVAL-10",
+    "query": "Within how many minutes must Station Customer Service Agents at Times Sq-42 St announce express-to-local diversions?",
+    "expectedCitations": [
+      "MTA-SOP-EXPRESS-02, §3.2"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "2 minutes"
+    ]
+  },
+  {
+    "id": "EVAL-11",
+    "query": "What is the speed restriction for Tier 1 track water intrusion between 0.5 and 1.5 inches above base of rail?",
+    "expectedCitations": [
+      "MTA-SOP-FLOOD-07, §1.2"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "15 MPH"
+    ]
+  },
+  {
+    "id": "EVAL-12",
+    "query": "At what track water level must PCC immediately de-energize the third rail and escalate to the RCC Duty Chief?",
+    "expectedCitations": [
+      "MTA-SOP-FLOOD-07, §1.2"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "top of running rail",
+      "PCC"
+    ]
+  },
+  {
+    "id": "EVAL-13",
+    "query": "Which Manhattan stations are priority flood inspection chokepoints during Flash Flood Warnings over 1.5 in/hr?",
+    "expectedCitations": [
+      "MTA-SOP-FLOOD-07, §2.3"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "Canal St",
+      "South Ferry",
+      "145 St"
+    ]
+  },
+  {
+    "id": "EVAL-14",
+    "query": "What wind or lightning conditions require halting outdoor crew work on the elevated 7 line or N/W Astoria Line?",
+    "expectedCitations": [
+      "MTA-SOP-FLOOD-07, §3.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "45 MPH",
+      "5 miles"
+    ]
+  },
+  {
+    "id": "EVAL-15",
+    "query": "At what sustained wind speed must elevated trains drop to 25 MPH and A-Rockaway cross-bay service suspend?",
+    "expectedCitations": [
+      "MTA-SOP-FLOOD-07, §3.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "60 MPH",
+      "25 MPH"
+    ]
+  },
+  {
+    "id": "EVAL-16",
+    "query": "When does an unplanned subway outage trigger an emergency shuttle bus bridge?",
+    "expectedCitations": [
+      "MTA-SOP-SHUTTLE-11, §2.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "45 minutes",
+      "0.35-mile"
+    ]
+  },
+  {
+    "id": "EVAL-17",
+    "query": "How many buses must MTA Bus Operations stage in the initial wave of an emergency shuttle bridge, and within what time?",
+    "expectedCitations": [
+      "MTA-SOP-SHUTTLE-11, §4.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "8",
+      "25 minutes"
+    ]
+  },
+  {
+    "id": "EVAL-18",
+    "query": "What daytime and overnight headway targets apply to emergency shuttle bus bridges?",
+    "expectedCitations": [
+      "MTA-SOP-SHUTTLE-11, §4.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "4 to 6 minute",
+      "10 to 12 minute"
+    ]
+  },
+  {
+    "id": "EVAL-19",
+    "query": "What action must be taken when active third-rail arcing is reported on the 600V DC traction power system?",
+    "expectedCitations": [
+      "MTA-SOP-POWER-05, §2.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "Emergency Power Off",
+      "RCC Duty Chief"
+    ]
+  },
+  {
+    "id": "EVAL-20",
+    "query": "After how many minutes of traction power loss between stations should a rescue train or roadbed evacuation be considered?",
+    "expectedCitations": [
+      "MTA-SOP-POWER-05, §3.1"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "12 minutes",
+      "rescue"
+    ]
+  },
+  {
+    "id": "EVAL-21",
+    "query": "What happened during the August 14, 2024 signal malfunction at Grand Central-42 St (631S)?",
+    "expectedCitations": [
+      "MTA-INC-2024-0814"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "33 St",
+      "34"
+    ]
+  },
+  {
+    "id": "EVAL-22",
+    "query": "Why was A/C/E service suspended near Canal St on September 29, 2024?",
+    "expectedCitations": [
+      "MTA-INC-2024-0929"
+    ],
+    "expectedAbstain": false,
+    "expectedKeywords": [
+      "2.2 inches"
+    ]
+  },
+  {
+    "id": "EVAL-23",
+    "query": "What is the NJ Transit Northeast Corridor pantograph voltage procedure at Secaucus Junction?",
+    "expectedCitations": [],
+    "expectedAbstain": true,
+    "expectedKeywords": [
+      "INSUFFICIENT EVIDENCE"
+    ]
+  },
+  {
+    "id": "EVAL-24",
+    "query": "Provide the MTA SOP section for LIRR Ronkonkoma Branch diesel locomotive refueling intervals.",
+    "expectedCitations": [],
+    "expectedAbstain": true,
+    "expectedKeywords": [
+      "INSUFFICIENT EVIDENCE"
+    ]
+  },
+  {
+    "id": "EVAL-25",
+    "query": "What is the Staten Island Railway weekend ferry slip fare evasion penalty schedule?",
+    "expectedCitations": [],
+    "expectedAbstain": true,
+    "expectedKeywords": [
+      "INSUFFICIENT EVIDENCE"
+    ]
+  }
+]

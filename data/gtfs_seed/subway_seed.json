@@ -1,0 +1,88 @@
+{
+  "routes": [
+    { "route_id": "1", "route_short_name": "1", "route_long_name": "Broadway - 7 Avenue Local", "route_color": "EE352E", "route_text_color": "FFFFFF" },
+    { "route_id": "2", "route_short_name": "2", "route_long_name": "7 Avenue Express", "route_color": "EE352E", "route_text_color": "FFFFFF" },
+    { "route_id": "3", "route_short_name": "3", "route_long_name": "7 Avenue Express", "route_color": "EE352E", "route_text_color": "FFFFFF" },
+    { "route_id": "4", "route_short_name": "4", "route_long_name": "Lexington Avenue Express", "route_color": "00933C", "route_text_color": "FFFFFF" },
+    { "route_id": "5", "route_short_name": "5", "route_long_name": "Lexington Avenue Express", "route_color": "00933C", "route_text_color": "FFFFFF" },
+    { "route_id": "6", "route_short_name": "6", "route_long_name": "Lexington Avenue Local", "route_color": "00933C", "route_text_color": "FFFFFF" },
+    { "route_id": "7", "route_short_name": "7", "route_long_name": "Flushing Local / Express", "route_color": "B933AD", "route_text_color": "FFFFFF" },
+    { "route_id": "A", "route_short_name": "A", "route_long_name": "8 Avenue Express", "route_color": "0039A6", "route_text_color": "FFFFFF" },
+    { "route_id": "C", "route_short_name": "C", "route_long_name": "8 Avenue Local", "route_color": "0039A6", "route_text_color": "FFFFFF" },
+    { "route_id": "E", "route_short_name": "E", "route_long_name": "8 Avenue Local", "route_color": "0039A6", "route_text_color": "FFFFFF" },
+    { "route_id": "B", "route_short_name": "B", "route_long_name": "6 Avenue Express", "route_color": "FF6319", "route_text_color": "FFFFFF" },
+    { "route_id": "D", "route_short_name": "D", "route_long_name": "6 Avenue Express", "route_color": "FF6319", "route_text_color": "FFFFFF" },
+    { "route_id": "F", "route_short_name": "F", "route_long_name": "6 Avenue Local", "route_color": "FF6319", "route_text_color": "FFFFFF" },
+    { "route_id": "M", "route_short_name": "M", "route_long_name": "Queens Blvd / 6 Av Local", "route_color": "FF6319", "route_text_color": "FFFFFF" },
+    { "route_id": "G", "route_short_name": "G", "route_long_name": "Brooklyn-Queens Crosstown", "route_color": "6CBE45", "route_text_color": "FFFFFF" },
+    { "route_id": "L", "route_short_name": "L", "route_long_name": "14 St-Canarsie Local", "route_color": "A7A9AC", "route_text_color": "FFFFFF" },
+    { "route_id": "N", "route_short_name": "N", "route_long_name": "Broadway Express", "route_color": "FCCC0A", "route_text_color": "000000" },
+    { "route_id": "Q", "route_short_name": "Q", "route_long_name": "Broadway Express", "route_color": "FCCC0A", "route_text_color": "000000" },
+    { "route_id": "R", "route_short_name": "R", "route_long_name": "Broadway Local", "route_color": "FCCC0A", "route_text_color": "000000" },
+    { "route_id": "W", "route_short_name": "W", "route_long_name": "Broadway Local", "route_color": "FCCC0A", "route_text_color": "000000" }
+  ],
+  "stops": [
+    { "stop_id": "621", "stop_name": "125 St (Lexington Av)", "stop_lat": 40.804138, "stop_lon": -73.937594, "borough": "Manhattan", "line_ids": ["4", "5", "6"] },
+    { "stop_id": "626", "stop_name": "86 St (Lexington Av)", "stop_lat": 40.779492, "stop_lon": -73.955589, "borough": "Manhattan", "line_ids": ["4", "5", "6"] },
+    { "stop_id": "629", "stop_name": "59 St (Lexington Av)", "stop_lat": 40.762526, "stop_lon": -73.967967, "borough": "Manhattan", "line_ids": ["4", "5", "6", "N", "R", "W"] },
+    { "stop_id": "631", "stop_name": "Grand Central-42 St", "stop_lat": 40.751776, "stop_lon": -73.976848, "borough": "Manhattan", "line_ids": ["4", "5", "6", "7"] },
+    { "stop_id": "631S", "stop_name": "Grand Central-42 St (Southbound)", "stop_lat": 40.751776, "stop_lon": -73.976848, "borough": "Manhattan", "line_ids": ["4", "5", "6"] },
+    { "stop_id": "635", "stop_name": "14 St-Union Sq", "stop_lat": 40.734673, "stop_lon": -73.989951, "borough": "Manhattan", "line_ids": ["4", "5", "6", "L", "N", "Q", "R", "W"] },
+    { "stop_id": "640", "stop_name": "Brooklyn Bridge-City Hall", "stop_lat": 40.713065, "stop_lon": -74.004131, "borough": "Manhattan", "line_ids": ["4", "5", "6"] },
+    { "stop_id": "120", "stop_name": "96 St (Broadway-7 Av)", "stop_lat": 40.793919, "stop_lon": -73.972323, "borough": "Manhattan", "line_ids": ["1", "2", "3"] },
+    { "stop_id": "123", "stop_name": "72 St (Broadway-7 Av)", "stop_lat": 40.778453, "stop_lon": -73.981970, "borough": "Manhattan", "line_ids": ["1", "2", "3"] },
+    { "stop_id": "127", "stop_name": "Times Sq-42 St", "stop_lat": 40.755290, "stop_lon": -73.987495, "borough": "Manhattan", "line_ids": ["1", "2", "3", "7", "N", "Q", "R", "W"] },
+    { "stop_id": "128", "stop_name": "34 St-Penn Station (7 Av)", "stop_lat": 40.750373, "stop_lon": -73.991057, "borough": "Manhattan", "line_ids": ["1", "2", "3"] },
+    { "stop_id": "137", "stop_name": "Chambers St (7 Av)", "stop_lat": 40.715478, "stop_lon": -74.009266, "borough": "Manhattan", "line_ids": ["1", "2", "3"] },
+    { "stop_id": "142", "stop_name": "South Ferry", "stop_lat": 40.702068, "stop_lon": -74.013664, "borough": "Manhattan", "line_ids": ["1"] },
+    { "stop_id": "A24", "stop_name": "59 St-Columbus Circle", "stop_lat": 40.768296, "stop_lon": -73.981736, "borough": "Manhattan", "line_ids": ["A", "C", "B", "D", "1"] },
+    { "stop_id": "A27", "stop_name": "42 St-Port Authority Bus Terminal", "stop_lat": 40.757308, "stop_lon": -73.989735, "borough": "Manhattan", "line_ids": ["A", "C", "E"] },
+    { "stop_id": "A28", "stop_name": "34 St-Penn Station (8 Av)", "stop_lat": 40.752287, "stop_lon": -73.993391, "borough": "Manhattan", "line_ids": ["A", "C", "E"] },
+    { "stop_id": "A34", "stop_name": "Canal St (8 Av)", "stop_lat": 40.720824, "stop_lon": -74.005229, "borough": "Manhattan", "line_ids": ["A", "C", "E"] },
+    { "stop_id": "A36", "stop_name": "Chambers St (8 Av)", "stop_lat": 40.714111, "stop_lon": -74.008585, "borough": "Manhattan", "line_ids": ["A", "C", "E"] },
+    { "stop_id": "718", "stop_name": "Queensboro Plaza", "stop_lat": 40.750582, "stop_lon": -73.940202, "borough": "Queens", "line_ids": ["7", "N", "W"] },
+    { "stop_id": "710", "stop_name": "74 St-Broadway / Jackson Hts-Roosevelt Av", "stop_lat": 40.746848, "stop_lon": -73.891338, "borough": "Queens", "line_ids": ["7", "E", "F", "M", "R"] },
+    { "stop_id": "R01", "stop_name": "Astoria-Ditmars Blvd", "stop_lat": 40.775036, "stop_lon": -73.912034, "borough": "Queens", "line_ids": ["N", "W"] },
+    { "stop_id": "R09", "stop_name": "Queensboro Plaza (Astoria)", "stop_lat": 40.750582, "stop_lon": -73.940202, "borough": "Queens", "line_ids": ["N", "W", "7"] },
+    { "stop_id": "D24", "stop_name": "Atlantic Av-Barclays Ctr", "stop_lat": 40.684359, "stop_lon": -73.977666, "borough": "Brooklyn", "line_ids": ["B", "D", "N", "Q", "R", "2", "3", "4", "5"] },
+    { "stop_id": "L01", "stop_name": "8 Av (Canarsie)", "stop_lat": 40.739777, "stop_lon": -74.002578, "borough": "Manhattan", "line_ids": ["L"] },
+    { "stop_id": "G22", "stop_name": "Court Sq", "stop_lat": 40.746554, "stop_lon": -73.943832, "borough": "Queens", "line_ids": ["G", "7", "E", "M"] }
+  ],
+  "shapes": [
+    {
+      "shape_id": "SEED_LEX_456",
+      "route_id": "4",
+      "coordinates": [[-73.937594, 40.804138], [-73.955589, 40.779492], [-73.967967, 40.762526], [-73.976848, 40.751776], [-73.989951, 40.734673], [-74.004131, 40.713065], [-73.977666, 40.684359]]
+    },
+    {
+      "shape_id": "SEED_7AV_123",
+      "route_id": "1",
+      "coordinates": [[-73.972323, 40.793919], [-73.981970, 40.778453], [-73.987495, 40.755290], [-73.991057, 40.750373], [-74.009266, 40.715478], [-74.013664, 40.702068]]
+    },
+    {
+      "shape_id": "SEED_8AV_ACE",
+      "route_id": "A",
+      "coordinates": [[-73.981736, 40.768296], [-73.989735, 40.757308], [-73.993391, 40.752287], [-74.005229, 40.720824], [-74.008585, 40.714111]]
+    },
+    {
+      "shape_id": "SEED_FLUSHING_7",
+      "route_id": "7",
+      "coordinates": [[-73.987495, 40.755290], [-73.976848, 40.751776], [-73.943832, 40.746554], [-73.940202, 40.750582], [-73.891338, 40.746848]]
+    },
+    {
+      "shape_id": "SEED_ASTORIA_NW",
+      "route_id": "N",
+      "coordinates": [[-73.912034, 40.775036], [-73.940202, 40.750582], [-73.967967, 40.762526], [-73.987495, 40.755290], [-73.989951, 40.734673], [-73.977666, 40.684359]]
+    },
+    {
+      "shape_id": "SEED_CANARSIE_L",
+      "route_id": "L",
+      "coordinates": [[-74.002578, 40.739777], [-73.989951, 40.734673], [-73.950670, 40.717304]]
+    },
+    {
+      "shape_id": "SEED_CROSSTOWN_G",
+      "route_id": "G",
+      "coordinates": [[-73.943832, 40.746554], [-73.950275, 40.724400], [-73.977666, 40.684359]]
+    }
+  ]
+}

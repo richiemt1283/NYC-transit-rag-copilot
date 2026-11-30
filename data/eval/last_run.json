@@ -1,0 +1,522 @@
+{
+  "ranAt": "2026-11-30T23:28:11.419Z",
+  "results": [
+    {
+      "id": "EVAL-01",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-SIGNAL-04, §3.1",
+        "MTA-INC-2024-0814",
+        "MTA-SOP-SIGNAL-04, §1.1",
+        "MTA-SOP-SIGNAL-04, §2.1",
+        "MTA-SOP-SIGNAL-04, §4.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 66433,
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "All operational claims, including steps, numbers, track/stop IDs, speed limits, and thresholds, are directly supported by the cited sources. The historical incident is also accurately referenced."
+    },
+    {
+      "id": "EVAL-02",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-SIGNAL-04, §3.1",
+        "MTA-SOP-SIGNAL-04, §2.1",
+        "MTA-SOP-SIGNAL-04, §1.1",
+        "MTA-SOP-SIGNAL-04, §3.2",
+        "MTA-SOP-SIGNAL-04, §4.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 8008,
+      "topRerank": 10,
+      "answerPreview": "When passing a wayside signal displaying Stop under a verbal Key-By Order (`Rule 92(c)`) from the RCC Desk Superintendent on the Lexington Avenue Line, the maximum speed is **10 MPH** through the affected block until clearing the next green",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "All operational claims in the answer, including the 10 MPH maximum speed, Rule 92(c), RCC Desk Superintendent verbal Key-By Order, and the condition of continuing until clearing the next green/yellow aspect, are directly supported by MTA-SOP-SIGNAL-04, §3.1."
+    },
+    {
+      "id": "EVAL-03",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-SIGNAL-04, §3.1",
+        "MTA-INC-2024-0814",
+        "MTA-SOP-SIGNAL-04, §2.1",
+        "MTA-SOP-SIGNAL-04, §1.1",
+        "MTA-SOP-SIGNAL-04, §3.2"
+      ],
+      "rerankMethod": "llm",
+      "ms": 2223,
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately states that southbound 4 and 5 trains are restored to Express Track 2 at the 14 St-Union Sq (635) or Brooklyn Bridge-City Hall (640) interlocking once the signal block is clear, which is directly supported by MTA-SOP-SIGNAL-04, §3.1, point 4."
+    },
+    {
+      "id": "EVAL-04",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-SIGNAL-04, §3.2",
+        "MTA-SOP-SIGNAL-04, §1.1",
+        "MTA-SOP-SIGNAL-04, §3.1",
+        "MTA-SOP-SIGNAL-04, §4.1",
+        "MTA-SOP-SIGNAL-04, §2.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 8381,
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "All operational claims in the answer are directly supported by the cited source MTA-SOP-SIGNAL-04, §3.2. The rush hour times, termination points for '6' trains, purpose of termination, and the 90-second spacing requirement are all explicitly stated in the source."
+    },
+    {
+      "id": "EVAL-05",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-SIGNAL-04, §4.1",
+        "MTA-SOP-SIGNAL-04, §2.1",
+        "MTA-SOP-SIGNAL-04, §3.1",
+        "MTA-INC-2024-0814",
+        "MTA-SOP-SIGNAL-04, §1.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 3536,
+      "topRerank": 10,
+      "answerPreview": "If more than two consecutive track circuits fail on the Lexington Ave Line, the Signal Maintainer Desk must be notified within **3 minutes** [MTA-SOP-SIGNAL-04, §4.1].",
+      "recallHit": true,
+      "missingKeywords": [],
+      "keywordOk": true,
+      "answer": "If more than two consecutive track circuits fail on the Lexington Ave Line, the Signal Maintainer Desk must be notified within **3 minutes** [MTA-SOP-SIGNAL-04, §4.1].",
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the requirement in MTA-SOP-SIGNAL-04, §4.1, stating that if more than two consecutive track circuits fail, the Signal Maintainer Desk must be notified within 3 minutes. The context of the Lexington Ave Line is also supported by the scope of the SOP in §1.1."
+    },
+    {
+      "id": "EVAL-06",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-EXPRESS-02, §2.1",
+        "MTA-INC-2025-0118",
+        "MTA-SOP-EXPRESS-02, §3.2",
+        "MTA-SOP-EXPRESS-02, §1.1",
+        "MTA-SOP-EXPRESS-02, §2.4"
+      ],
+      "rerankMethod": "llm",
+      "ms": 29640,
+      "topRerank": 10,
+      "answerPreview": "To divert southbound `2` and `3` express trains onto Local Track 1 north of Times Sq-42 St (`127S`), use the following interlockings:\n\n1. **96 St (`120`) interlocking** [MTA-SOP-EXPRESS-02, §2.1].\n2. **72 St (`123`) interlocking** [MTA-SOP-",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "All operational claims, including the 96 St (120) and 72 St (123) interlockings for diverting southbound 2 and 3 trains onto Local Track 1 and holding 1 local trains up to 90 seconds at 79 St or 66 St-Lincoln Center north of Times Sq-42 St (127S), are directly supported by MTA-SOP-EXPRESS-02, §2.1."
+    },
+    {
+      "id": "EVAL-07",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-EXPRESS-02, §2.1",
+        "MTA-SOP-EXPRESS-02, §1.1",
+        "MTA-SOP-EXPRESS-02, §3.2",
+        "MTA-INC-2025-0118",
+        "MTA-SOP-EXPRESS-02, §2.4"
+      ],
+      "rerankMethod": "llm",
+      "ms": 17564,
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": null,
+      "judgeReason": "judge error: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more in"
+    },
+    {
+      "id": "EVAL-08",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-EXPRESS-02, §2.4",
+        "MTA-INC-2024-1104",
+        "MTA-SOP-EXPRESS-02, §1.1",
+        "MTA-SOP-EXPRESS-02, §2.1",
+        "MTA-SOP-SIGNAL-04, §3.2"
+      ],
+      "rerankMethod": "llm",
+      "ms": 32911,
+      "topRerank": 10,
+      "answerPreview": "If a CBTC Wayside Interface Unit (WIU) drop forces `A`/`C`/`E` trains into **Secondary Mode (Fixed-Block)**, the following train separation is required:\n\n1. **Minimum Train Separation:** Dispatchers must increase minimum train separation fr",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "All operational claims, numbers (2.5 minutes to 4.5 minutes), stop IDs (A24, A27S), and historical incident details are directly supported by the cited sources (MTA-SOP-EXPRESS-02 §2.4 and MTA-INC-2024-1104)."
+    },
+    {
+      "id": "EVAL-09",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-EXPRESS-02, §2.4",
+        "MTA-INC-2024-1104",
+        "MTA-SOP-EXPRESS-02, §1.1",
+        "MTA-SOP-EXPRESS-02, §3.2",
+        "MTA-SOP-EXPRESS-02, §2.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 305389,
+      "topRerank": 10,
+      "answerPreview": "To protect Queens Boulevard `E` headways entering 50 St / 42 St-Port Authority (`A27`) during an 8th Ave CBTC degradation:\n\n1. **Short-Turn Frequency:** Short-turn **every third `C` train** [MTA-SOP-EXPRESS-02, §2.4].\n2. **Turnback Location",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "Every claim in the answer—including the frequency of short-turning every third C train, the turnback locations of Euclid Av or 168 St, and the trigger condition of Midtown platform dwell times exceeding 120 seconds—is directly supported by MTA-SOP-EXPRESS-02, §2.4."
+    },
+    {
+      "id": "EVAL-10",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-EXPRESS-02, §3.2",
+        "MTA-SOP-EXPRESS-02, §1.1",
+        "MTA-SOP-EXPRESS-02, §2.1",
+        "MTA-SOP-EXPRESS-02, §2.4",
+        "MTA-SOP-SIGNAL-04, §3.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 199516,
+      "topRerank": 10,
+      "answerPreview": "Station Customer Service Agents at Times Sq-42 St (`127`/`A27`) must broadcast platform-specific reroute notices within **2 minutes** of diversion activation [MTA-SOP-EXPRESS-02, §3.2].",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the cited source MTA-SOP-EXPRESS-02, §3.2, which explicitly states that Station Customer Service Agents at Times Sq-42 St (127/A27) must broadcast platform-specific reroute notices within 2 minutes of diversion activation."
+    },
+    {
+      "id": "EVAL-11",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-FLOOD-07, §1.2",
+        "MTA-INC-2024-0929",
+        "MTA-SOP-FLOOD-07, §2.3",
+        "MTA-SOP-FLOOD-07, §3.1",
+        "MTA-INC-2025-0203"
+      ],
+      "rerankMethod": "llm",
+      "ms": 3425,
+      "topRerank": 10,
+      "answerPreview": "For Tier 1 track water intrusion (0.5 to 1.5 inches above base of rail), the operational speed restriction and protocol are:\n\n1. **Speed Restriction**: Proceed at restricted speed (**15 MPH**) [MTA-SOP-FLOOD-07, §1.2].\n2. **Pump Verificatio",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the Tier 1 track water intrusion speed restriction (15 MPH) and protocol (verify continuous operation of trackside sump pumps) as stated in MTA-SOP-FLOOD-07, §1.2, without any invented numbers or procedures."
+    },
+    {
+      "id": "EVAL-12",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-FLOOD-07, §1.2",
+        "MTA-INC-2024-0929",
+        "MTA-SOP-POWER-05, §2.1",
+        "MTA-SOP-FLOOD-07, §2.3",
+        "MTA-SOP-POWER-05, §3.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 3795,
+      "topRerank": 10,
+      "answerPreview": "PCC must immediately de-energize the third rail and escalate to the RCC Duty Chief when track water is at or above the top of the running rail, or contacting the third-rail protection board (Tier 3 water intrusion) [MTA-SOP-FLOOD-07, §1.2].",
+      "recallHit": true,
+      "missingKeywords": [],
+      "keywordOk": true,
+      "answer": "PCC must immediately de-energize the third rail and escalate to the RCC Duty Chief when track water is at or above the top of the running rail, or contacting the third-rail protection board (Tier 3 water intrusion) [MTA-SOP-FLOOD-07, §1.2].",
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the conditions specified in MTA-SOP-FLOOD-07, §1.2 for Tier 3 water intrusion (water at or above the top of the running rail, or contacting the third-rail protection board) which requires immediate third-rail de-energization by the PCC and escalation to the RCC Duty Chief."
+    },
+    {
+      "id": "EVAL-13",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-FLOOD-07, §2.3",
+        "MTA-INC-2024-0929",
+        "MTA-SOP-FLOOD-07, §1.2",
+        "MTA-SOP-FLOOD-07, §3.1",
+        "MTA-SOP-EXPRESS-02, §2.4"
+      ],
+      "rerankMethod": "llm",
+      "ms": 3102,
+      "topRerank": 10,
+      "answerPreview": "Based on MTA Standard Operating Procedures, the priority flood inspection chokepoints during National Weather Service Flash Flood Warnings (>1.5 in/hr rainfall) are:\n\n1. **Canal St (`A34`) & Spring St**: Inspect ejector pits and street-grat",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the stations, stop IDs, procedures, and threshold criteria listed in Cited Source MTA-SOP-FLOOD-07, §2.3, without any unsupported claims or invented numbers."
+    },
+    {
+      "id": "EVAL-14",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-FLOOD-07, §3.1",
+        "MTA-INC-2025-0203",
+        "MTA-INC-2024-1212",
+        "MTA-SOP-FLOOD-07, §1.2",
+        "MTA-SOP-FLOOD-07, §2.3"
+      ],
+      "rerankMethod": "llm",
+      "ms": 2908,
+      "topRerank": 10,
+      "answerPreview": "Based on the MTA Standard Operating Procedures, the conditions that require halting outdoor crew work on the elevated 7 line or N/W Astoria Line are:\n\n1. **Sustained Winds $\\ge$ 45 MPH** [MTA-SOP-FLOOD-07, §3.1]\n2. **Lightning within 5 mile",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the conditions and protocols for halting outdoor crew work on the elevated 7 line and N/W Astoria Line as stated in MTA-SOP-FLOOD-07, §3.1, with no invented numbers or procedures."
+    },
+    {
+      "id": "EVAL-15",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-FLOOD-07, §3.1",
+        "MTA-INC-2025-0203",
+        "MTA-SOP-FLOOD-07, §1.2",
+        "MTA-SOP-SHUTTLE-11, §2.1",
+        "MTA-SOP-FLOOD-07, §2.3"
+      ],
+      "rerankMethod": "llm",
+      "ms": 2951,
+      "topRerank": 10,
+      "answerPreview": "Based on the indexed MTA Standard Operating Procedures, elevated trains must drop to 25 MPH and A-Rockaway cross-bay service must suspend at the following sustained wind speed:\n\n1. **Sustained Winds $\\ge$ 60 MPH**: Restrict elevated train s",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the threshold from MTA-SOP-FLOOD-07, §3.1 stating that sustained winds >= 60 MPH require restricting elevated train speed to 25 MPH and suspending Rockaway A-train cross-bay service over the Jamaica Bay trestle."
+    },
+    {
+      "id": "EVAL-16",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-SHUTTLE-11, §2.1",
+        "MTA-SOP-SHUTTLE-11, §4.1",
+        "MTA-SOP-FLOOD-07, §1.2",
+        "MTA-INC-2024-1212",
+        "MTA-SOP-POWER-05, §3.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 3067,
+      "topRerank": 10,
+      "answerPreview": "An unplanned subway outage triggers an emergency shuttle bus bridge when the following criteria are met:\n\n1. **Duration Projection**: The trunk or branch subway outage is projected to last **longer than 45 minutes** [MTA-SOP-SHUTTLE-11, §2.",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the criteria provided in MTA-SOP-SHUTTLE-11, §2.1 for triggering an emergency shuttle bus bridge (duration longer than 45 minutes and no parallel subway alternative within a 0.35-mile walking radius) without any invented numbers or unsupported procedures."
+    },
+    {
+      "id": "EVAL-17",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-SHUTTLE-11, §4.1",
+        "MTA-SOP-SHUTTLE-11, §2.1",
+        "MTA-INC-2024-1212",
+        "MTA-SOP-POWER-05, §3.1",
+        "MTA-SOP-POWER-05, §2.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 3181,
+      "topRerank": 10,
+      "answerPreview": "For an emergency shuttle bus bridge, MTA Bus Operations must deploy:\n\n1. **Initial Pull-Out**: An initial wave of **8 articulated or standard buses** (with a minimum of 100% low-floor wheelchair ramp equipped) [MTA-SOP-SHUTTLE-11, §4.1].\n2.",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the requirement from MTA-SOP-SHUTTLE-11, §4.1, stating that an initial wave of 8 articulated or standard buses with a minimum of 100% low-floor wheelchair ramp equipment must be deployed within 25 minutes of the RCC declaration."
+    },
+    {
+      "id": "EVAL-18",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-SHUTTLE-11, §4.1",
+        "MTA-INC-2024-1212",
+        "MTA-SOP-SHUTTLE-11, §2.1",
+        "MTA-SOP-SIGNAL-04, §3.2",
+        "MTA-SOP-EXPRESS-02, §2.4"
+      ],
+      "rerankMethod": "llm",
+      "ms": 2892,
+      "topRerank": 10,
+      "answerPreview": "Dispatcher Guidance:\n\nThe following headway targets apply to emergency shuttle bus bridges:\n\n1. **Daytime Hours (06:00–22:00)**: Maintain **4 to 6 minute** shuttle departures [MTA-SOP-SHUTTLE-11, §4.1].\n2. **Overnight Hours (22:00–06:00)**:",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the daytime (4 to 6 minute) and overnight (10 to 12 minute) headway targets for emergency shuttle bus bridges as stated in MTA-SOP-SHUTTLE-11, §4.1, without any invented numbers or procedures."
+    },
+    {
+      "id": "EVAL-19",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-POWER-05, §2.1",
+        "MTA-INC-2024-1212",
+        "MTA-SOP-POWER-05, §3.1",
+        "MTA-SOP-FLOOD-07, §1.2",
+        "MTA-SOP-SIGNAL-04, §4.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 3080,
+      "topRerank": 10,
+      "answerPreview": "When active third-rail arcing is reported on the 600V DC traction power system, dispatchers must take the following immediate actions:\n\n1. **Immediate Power Removal:** Request an Emergency Power Off (EPO) through the Power Control Center (P",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the procedural steps and requirements outlined in MTA-SOP-POWER-05 §2.1 for handling active third-rail arcing on the 600V DC traction power system, including requesting an EPO, holding trains, and escalating to the RCC Duty Chief and FDNY Liaison Desk."
+    },
+    {
+      "id": "EVAL-20",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-SOP-POWER-05, §3.1",
+        "MTA-SOP-POWER-05, §2.1",
+        "MTA-SOP-FLOOD-07, §1.2",
+        "MTA-SOP-SHUTTLE-11, §2.1",
+        "MTA-SOP-SHUTTLE-11, §4.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 2875,
+      "topRerank": 10,
+      "answerPreview": "After **12 minutes** of traction power loss between stations where power cannot be safely restored, a rescue train or roadbed evacuation should be considered according to the following protocol [MTA-SOP-POWER-05, §3.1]:\n\n1. **Preferred Opti",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "The answer accurately reflects the information provided in MTA-SOP-POWER-05, §3.1, regarding the 12-minute threshold for traction power loss between stations, the preferred rescue train option, and the last resort roadbed evacuation protocol."
+    },
+    {
+      "id": "EVAL-21",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-INC-2024-0814",
+        "MTA-SOP-SIGNAL-04, §3.1",
+        "MTA-SOP-SIGNAL-04, §2.1",
+        "MTA-SOP-SIGNAL-04, §3.2",
+        "MTA-INC-2024-1104"
+      ],
+      "rerankMethod": "llm",
+      "ms": 3061,
+      "topRerank": 10,
+      "answerPreview": "Based on the indexed MTA operational records, here is what occurred during the August 14, 2024 signal malfunction:\n\n* **Incident Overview:** A southbound Express Track 2 wayside signal relay fault occurred south of Grand Central-42 St (GTFS",
+      "recallHit": true,
+      "keywordOk": true,
+      "faithful": true,
+      "judgeReason": "All claims in the answer regarding the August 14, 2024 incident—including the track, location, GTFS stop ID, duration, number of delayed trains, rerouting details, and maintenance actions—are directly supported by the provided text in MTA-INC-2024-0814 and MTA-SOP-SIGNAL-04, §3.1."
+    },
+    {
+      "id": "EVAL-22",
+      "status": "ok",
+      "expectedAbstain": false,
+      "abstained": false,
+      "retrieved": [
+        "MTA-INC-2024-0929",
+        "MTA-SOP-FLOOD-07, §2.3",
+        "MTA-INC-2024-1104",
+        "MTA-SOP-EXPRESS-02, §2.4",
+        "MTA-SOP-EXPRESS-02, §3.2"
+      ],
+      "rerankMethod": "llm",
+      "ms": 3101,
+      "topRerank": 10,
+      "answerPreview": "A/C/E service near Canal St was suspended on September 29, 2024, due to the following operational conditions:\n\n1. **Flash Flooding:** Heavy flash flooding (2.1 inches per hour) overwhelmed street catch basins near Canal St (Stop ID A34), ca",
+      "recallHit": true,
+      "missingKeywords": [],
+      "keywordOk": true,
+      "answer": "A/C/E service near Canal St was suspended on September 29, 2024, due to the following operational conditions:\n\n1. **Flash Flooding:** Heavy flash flooding (2.1 inches per hour) overwhelmed street catch basins near Canal St (Stop ID A34), causing track water levels to rise 2.2 inches above the running rail on Tracks A1 and A2 [MTA-INC-2024-0929].\n2. **Third Rail De-energization:** The Power Control Center (PCC) de-energized the third rail in accordance with MTA-SOP-FLOOD-07 §1.2 [MTA-INC-2024-0929].\n3. **Service Suspension:** A/C/E service was suspended between 34 St-Penn Station (A28) and Chambers St while Maintenance of Way (MOW) pump crews cleared the invert [MTA-INC-2024-0929].",
+      "faithful": true,
+      "judgeReason": "Every claim in the answer regarding the flash flooding rate, water levels, third rail de-energization procedure, and the suspended service route between 34 St-Penn Station and Chambers St is directly supported by source MTA-INC-2024-0929."
+    },
+    {
+      "id": "EVAL-23",
+      "status": "ok",
+      "expectedAbstain": true,
+      "abstained": true,
+      "retrieved": [
+        "MTA-SOP-EXPRESS-02, §2.4",
+        "MTA-SOP-EXPRESS-02, §3.2",
+        "MTA-SOP-POWER-05, §2.1",
+        "MTA-SOP-POWER-05, §3.1",
+        "MTA-SOP-FLOOD-07, §1.2"
+      ],
+      "rerankMethod": "llm",
+      "ms": 2094,
+      "topRerank": 0,
+      "answerPreview": "INSUFFICIENT EVIDENCE IN INDEXED MTA CORPUS: No sufficiently relevant NYC Subway SOP section or historical delay incident matched your query. Verify line filters or expand the indexed SOP corpus before taking operational action.",
+      "keywordOk": true,
+      "faithful": true
+    },
+    {
+      "id": "EVAL-24",
+      "status": "ok",
+      "expectedAbstain": true,
+      "abstained": true,
+      "retrieved": [
+        "MTA-SOP-SIGNAL-04, §1.1",
+        "MTA-SOP-POWER-05, §3.1",
+        "MTA-SOP-POWER-05, §2.1",
+        "MTA-SOP-SIGNAL-04, §3.1",
+        "MTA-SOP-FLOOD-07, §1.2"
+      ],
+      "rerankMethod": "llm",
+      "ms": 2290,
+      "topRerank": 0,
+      "answerPreview": "INSUFFICIENT EVIDENCE IN INDEXED MTA CORPUS: No sufficiently relevant NYC Subway SOP section or historical delay incident matched your query. Verify line filters or expand the indexed SOP corpus before taking operational action.",
+      "keywordOk": true,
+      "faithful": true
+    },
+    {
+      "id": "EVAL-25",
+      "status": "ok",
+      "expectedAbstain": true,
+      "abstained": true,
+      "retrieved": [
+        "MTA-SOP-FLOOD-07, §2.3",
+        "MTA-SOP-SIGNAL-04, §3.1",
+        "MTA-INC-2024-0814",
+        "MTA-INC-2024-0929",
+        "MTA-SOP-SIGNAL-04, §4.1"
+      ],
+      "rerankMethod": "llm",
+      "ms": 2381,
+      "topRerank": 0,
+      "answerPreview": "INSUFFICIENT EVIDENCE IN INDEXED MTA CORPUS: No sufficiently relevant NYC Subway SOP section or historical delay incident matched your query. Verify line filters or expand the indexed SOP corpus before taking operational action.",
+      "keywordOk": true,
+      "faithful": true
+    }
+  ]
+}
