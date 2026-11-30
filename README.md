@@ -1,4 +1,4 @@
-# nyc-transit-rag-copilot
+# NYC-transit-rag-copilot
 
 Operational intelligence RAG copilot for NYC Subway dispatchers and transit analysts. Combines **MTA Standard Operating Procedures (SOPs)**, **historical delay incident logs**, and **MTA GTFS static station/line geometry** with:
 
